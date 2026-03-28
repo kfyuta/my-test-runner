@@ -1,3 +1,5 @@
+package org.example;
+
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.nio.file.Files;
@@ -19,7 +21,7 @@ public class MyCustomTestRunner {
                          .toList();
             testClasses.forEach(MyCustomTestRunner::runTest);
         } catch (Exception e) {
-            System.err.println("設定ファイルの読み込みに失敗しました: " + e.getMessage());
+            System.err.println("Failed to load config file.: " + e.getMessage());
         }
     }
 
